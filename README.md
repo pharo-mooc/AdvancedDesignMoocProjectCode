@@ -15,7 +15,7 @@ So far it contains
 The following does not work for now.
 ```
 Metacello new
-   baseline: 'AdvancedDesignMoocProjectCode';
+   baseline: 'RobotsProject';
    repository: 'github://pharo-mooc/AdvancedDesignMoocProjectCode';
    load.
 ```
